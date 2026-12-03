@@ -14,7 +14,7 @@ ref: Documents
 - [(Förder-) Mitglied werden oder Stammdaten ändern / Become a (sustaining) Member or change data ](/de/governance/become_member.html)
 
 - [Geschäftsordnung des Vorstandes v1.1 (Stand: 19.11.2024) ](/files/gov/20241119 - Version 1.1 Geschäftsordnung für den Vorstand DENOG.pdf)
-- [Guidance DENOG Jahreskonferenzvergabe Version 1.0 (Stand: 10.11.2020) ](/files/gov/20240920 - DENOG Konferenz - Konferenz Wahl & Anforderung - FINAL 2.0.pdf)
+- [Guidance DENOG Jahreskonferenzvergabe Version 2.0 (Stand: 18.11.2024) ](/files/gov/20240920 - DENOG Konferenz - Konferenz Wahl & Anforderung - FINAL 2.0.pdf)
 - [Reisekosten Regelung DENOG e.V. (Stand: 22.04.2021) ](/files/gov/20210422 DENOG eV Reisekostenregelung Final.pdf)
 
 
