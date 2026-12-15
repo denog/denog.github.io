@@ -32,6 +32,13 @@ redirect_from: "/"
             <div class="newsblockwrapper">
 
                 <article>
+                    <h4>DENOG e.V. Member Days 2027</h4>
+                    <br />
+                    <p>Hier treffen sich aktive und interessierte Mitglieder des DENOG e.V. für zwei Tage in Erfurt</p>
+                    <a href="/de/events/member-days-2027.html" class="btn btn-custom-default pull-right">zur Anmeldung <i class="ion-arrow-right-c"></i></a>
+                </article> 
+
+                <article>
                     <h4>DENOG e.V. Mitgliederversammlung</h4>
                     <br />
                     <p>Die DENOG e.V. Mitgliederversammlung 2026 findet am 03.12. statt  </p>
