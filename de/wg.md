@@ -10,6 +10,7 @@ Working Groups sind themenspezifische Arbeitskreise (nach §11 der [Satzung](/de
 
 
 - [Access WG](#access-wg)
+- [OT / IoT WG](#ot--iot-wg)
 - Diversity WG
 - Event WG
 - IT WG
@@ -42,6 +43,22 @@ Im Fokus stehen jene spezifischen Herausforderungen und Fragestellungen, die auf
 | - | - |
 | Meetups/Events | WG Meeting @ DENOG Member Days (Q1 jedes Jahr) <br> WG Meeting @ DENOG Conference (Q4 jedes Jahr) <br>WG Meeting @ Online (TBD) |
 
+## OT / IoT WG
+Die **OT (Operational Technology) / IoT (Internet of Things) Working Group (WG)** soll dem Austausch über diesen stetig wachsenden und gerade im Bereich der Security auch immer wichtigeren aber oft übersehenden Themenfeld gewidmet sein.
+
+Im Fokus stehen die spezifischen Herausforderungen und Fragestellungen aufgrund der besonderen technischen und regulatorischen Anforderungen. Im Besonderen soll die WG aber auch Best-Practices erarbeiten und dem Erfahrungsaustausch dienen.
+
+| Was? | Wo & Wie? |
+| - | - |
+| Mailingliste/Google Group | [https://groups.google.com/a/denog.de/g/denog-wg-ot](https://groups.google.com/a/denog.de/g/denog-wg-ot) |
+| - | - |
+| Matrix/Chat Room | [#denog-wg-ot:matrix.org](https://matrix.to/#/#denog-wg-ot:matrix.org) |
+| - | - |
+| Co-Chairs | [Lara Hallaczek](mailto:lara@denog.de) & Jadyn Jäger |
+| - | - |
+| Sprache | Deutsch (Primär), Englisch  |
+| - | - |
+| Meetups/Events | WG Meeting @ Online (TBD) |
 
 ## Outreach WG
 Die **Outreach Working Group (WG)** ist eine DENOG-interne WG, welche sich der Positionierung des Vereins und dessen Kommunikation verschrieben hat.
