@@ -1,6 +1,6 @@
 ---
 title: DENOG20 - Start
-date: 2028-11-15
+date: 2028-11-26
 layout: conference
 lang: de
 year: 2028
