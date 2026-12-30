@@ -34,6 +34,7 @@ order: 0
   <a href="pc.html">Programme Committee </a><br />
   <a href="cfp.html">Call for Papers</a><br />
   <a href="agenda.html">Agenda</a><br />
+  <a href="recordings.html">Recordings & Slides</a><br />
   <a href="social.html">Social Event</a><br /> 
   <a href="orga.html">Orga Team & PC</a><br />
   <a href="sponsoring.html">Sponsoring</a><br />

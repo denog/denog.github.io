@@ -15,31 +15,38 @@ Die Folien aller Vorträge werden in englischer Sprache vorliegen. Alle Vorträg
   <tr bgcolor="#1fb714"><td>12:00</td><td>13:00</td><td colspan="3">Anmeldung &amp; Welcome Lunch</td></tr>
   <tr>
     <td>13:00</td>
-    <td>13:45</td>
+    <td>13:15</td>
     <td>Begrüßung</td>
     <td>DENOG Orga</td>
     <td></td>
+  </tr>
+  <tr>
+    <td>13:15</td>
+    <td>13:45</td>
+    <td>DE-CIX Update</td>
+    <td>Thomas King, Arnold Nipper</td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611231315_Thomas_King__Arnold_Nipper__DE-CIX_Update.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4002-de_cix_update">Video</a></td>
   </tr>
   <tr>
     <td>13:45</td>
     <td>14:15</td>
     <td><a href="#agenda10" name="showtip" id="showtip">BH, sBH &amp; RTDCoS</a></td>
     <td>Markus Weber</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611231345_Markus_Weber__rtBH-rtsBH-rtsdCoS-AS286-v23c.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4003-bh_sbh_rtdcos_">Video</a></td>
   </tr>
   <tr>
     <td>14:15</td>
     <td>14:45</td>
     <td><a href="#agenda11" name="showtip" id="showtip">Criminal Clouds, Rouge Routers and Darknet DDoS Deals</a></td>
     <td>Infoblox</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611231415_Claudia_Johnson__Criminal_Clouds_Rogue_Routers_Darknet_DDoS_Deals.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4004-criminal_clouds_rogue_routers_and_darknet_ddos_deals">Video</a></td>
   </tr>
   <tr>
     <td>14:45</td>
     <td>15:10</td>
     <td><a href="#agenda3" name="showtip" id="showtip">Lightning Talks</a></td>
     <td></td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611231445a_Wolfgang_Stief__Computermuseum_Muenchen.pdf">PDF - Computermuseum München</a><br><a href="https://github.com/denog/media/blob/main/DENOG8/201611231445b_Moritz_Frenzel__Nesting_DWDM_within_CWDM.pdf">PDF - Nesting DWDM within CWDM</a><br><a href="https://github.com/denog/media/blob/main/DENOG8/201611231445c_Jan_Cermak__Turris_Omnia.pdf">PDF - Turris Omnia</a><br><a href="https://github.com/denog/media/blob/main/DENOG8/201611231445d_Thomas_King__RFC7999.pdf">PDF - RFC7999</a><br><a href="https://github.com/denog/media/blob/main/DENOG8/201611231445e_Sebastian_Abt__APDN.pdf">PDF - APDN</a><br><a href="https://media.ccc.de/v/denog16-4005-lightning_talks">Video</a></td>
   </tr>
   <tr bgcolor="#1fb714"><td>15:10</td><td>16:00</td><td colspan="3">Kaffeepause</td></tr>
   <tr>
@@ -47,21 +54,21 @@ Die Folien aller Vorträge werden in englischer Sprache vorliegen. Alle Vorträg
     <td>16:30</td>
     <td><a href="#agenda4" name="showtip" id="showtip">Illegimate Source IPs At Internet Exchange Points</a></td>
     <td>Florian Streibelt</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611231600_Florian_Streibelt__Illegimate_Source_IPs_At_Internet_Exchange_Points.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4007-illegitimate_source_ips_at_internet_exchange_points">Video</a></td>
   </tr>
   <tr>
     <td>16:30</td>
     <td>17:00</td>
     <td><a href="#agenda1" name="showtip" id="showtip">Next-Generation Traffic Engineering with SPRING</a></td>
     <td>Sebastian Graf</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611231630_Sebastian_Graf__Next-Generation_Traffic_Engineering_with_SPRING.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4008-next_generation_traffic_engineering_with_spring">Video</a></td>
   </tr>
   <tr>
     <td>17:00</td>
     <td>17:30</td>
     <td><a href="#agenda6" name="showtip" id="showtip">Layer 2 Bitstream Access als TAL-Ersatz</a></td>
     <td>Oliver Knapp</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611231700_Oliver_Knapp__Layer2_Bitstream_Access_als_TAL-Ersatz.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4009-layer_2_bitstream_access_als_tal_ersatz">Video</a></td>
   </tr>
   <tr>
     <td>17:30</td>
@@ -88,28 +95,28 @@ Die Folien aller Vorträge werden in englischer Sprache vorliegen. Alle Vorträg
     <td>9:30</td>
     <td><a href="#agenda8" name="showtip" id="showtip">BGP PCAP Parser</a></td>
     <td>Christoph Dietzel</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611240900_Christoph_Dietzel__PCAP_BGP_Parser.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4011-bgp_pcap_parser">Video</a></td>
   </tr>
   <tr>
     <td>9:30</td>
     <td>10:00</td>
     <td><a href="#agenda9" name="showtip" id="showtip">Monitoring with Prometheus and Grafana</a></td>
     <td>Richard Hartmann</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611240930_Richard_Hartmann__Monitoring_with_Prometheus_and_Grafana.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4012-monitoring_with_prometheus_and_grafana">Video</a></td>
   </tr>
   <tr>
     <td>10:00</td>
     <td>10:30</td>
     <td><a href="#agenda5" name="showtip" id="showtip">New Developments in Address Policy and Community Tools</a></td>
     <td>Vesna Manojlovic, Florian Obser</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611241000_Vesna_Manojlovic__Florian_Obser__New_Developments_in_Address_Policy_and_Community_Tools.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4013-new_developments_in_address_policy_and_community_tools">Video</a></td>
   </tr>
   <tr>
     <td>10:30</td>
     <td>10:50</td>
     <td><a href="#agenda13" name="showtip" id="showtip">Monitoring ISP Networks Without DPI</a></td>
     <td>Timo Klos, Stefan Meinders</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611241030_Stefan_Meinders__Prime_Time_Availability.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4014-monitoring_isp_networks_without_dpi">Video</a></td>
   </tr>
 
   <tr bgcolor="#1fb714"><td>10:50</td><td>11:40</td><td colspan="3">Kaffeepause</td></tr>
@@ -118,21 +125,21 @@ Die Folien aller Vorträge werden in englischer Sprache vorliegen. Alle Vorträg
     <td>12:10</td>
     <td><a href="#agenda2" name="showtip" id="showtip">Protect your edge, BGP security made simple</a></td>
     <td>Theo Voss</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611241140_Theo_Voss__Protect_Your_Edge.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4016-protect_your_edge_bgp_security_made_simple">Video</a></td>
   </tr>
   <tr>
     <td>12:10</td>
     <td>12:40</td>
     <td><a href="#agenda12" name="showtip" id="showtip">Scaling BIRD Routeservers</a></td>
     <td>Benedikt Rudolph</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611241210_Benedikt_Rudolph__Scaling_BIRD_Routes_Servers.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4017-scaling_bird_routeservers">Video</a></td>
   </tr>
   <tr>
     <td>12:40</td>
     <td>13:00</td>
     <td>Closing Talk</td>
     <td>DENOG Orga</td>
-    <td></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG8/201611241240_Marcus_Stoegbauer__DENOG8_Closing_Notes.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog16-4018-closing">Video</a></td>
   </tr>
   <tr bgcolor="#1fb714"><td>13:00</td><td>14:30</td><td colspan="3">Abschiedslunch &amp; Kaffee</td></tr>
 </tbody></table>

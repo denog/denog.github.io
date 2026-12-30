@@ -14,6 +14,8 @@ meeting_type: conference
 
 ![DENOG7]({{ site.url }}/images/meeting-6.jpg){:class="img-responsive"}
 
+Die Folien sind auf der [Agenda-Seite]({{ site.url }}/de/meetings/denog6/agenda.html) verlinkt.
+
 ## Call for Papers published
 
 We are pleased to hereby invite applications for presentations or lightning talks to be held at this event. You can find more information about the topics, meeting countdown and information on the [CFP Page]({{ site.url }}/de/meetings/denog6/cfp.html)

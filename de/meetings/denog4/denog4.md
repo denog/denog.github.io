@@ -14,6 +14,8 @@ meeting_type: conference
 
 ![DENOG4]({{ site.url }}/images/meeting-4.jpg){:class="img-responsive"}
 
+Die Folien sind auf der [Agenda-Seite]({{ site.url }}/de/meetings/denog4/agenda.html) verlinkt.
+
 ## 2012-08-08 Preliminary Agenda published
 
 We are making good progress, the preliminary agenda for DENOG4 has been published. Make sure you register until August 31 to make use of our Early Bird rebate, from September 1 on the fees will go up.
