@@ -15,7 +15,6 @@ Alle Videos sind veröffentlich auf dem <b>[Youtube-Kanal von DENOG](https://www
 
 {% assign meetingArray = site.pages|where: "lang", page.lang | sort: 'date' %}
 {% assign currentDate = site.time|date: '%Y-%m-%d' %}
-{% assign presentations = site.static_files | where: "media", true %}
 
 # Bevorstehende Veranstaltungen
 {% for entry in meetingArray reversed %}
@@ -28,18 +27,6 @@ Alle Videos sind veröffentlich auf dem <b>[Youtube-Kanal von DENOG](https://www
                 {% else %}
 **{{ entry.date }}**: [{{ entry.meeting }}, {{ entry.city }}]({{ entry.url }})
                 {% endif %}
-<!-- Funktioniert nie und geht immer wieder kaputt: 
-<details>
-    <summary><b>Slides</b> (click to expand)</summary>
-<ul>
-		{% for presentation in presentations %}
-<li>{{ presentation.path }}</li>
-    			{% if presentation.path contains entry.meeting %}
-<li><a href="{{ presentation.path }}">{{ presentation.basename | replace: "_", " " }}</a></li>
-    			{% endif %}
-		{% endfor %}
-</ul>
-</details> -->
            {% endif %}
         {% endif %}
     {% endif %}
@@ -58,18 +45,6 @@ Alle Videos sind veröffentlich auf dem <b>[Youtube-Kanal von DENOG](https://www
                 {% else %}
 **{{ entry.date }}**: [{{ entry.meeting }}, {{ entry.city }}]({{ entry.url }})
                 {% endif %}
-<!-- Funktioniert nie und geht immer wieder kaputt: 
-<details>
-    <summary><b>Slides</b> (click to expand)</summary>
-<ul>
-		{% for presentation in presentations %}
-<li>{{ presentation.path }}</li>
-    			{% if presentation.path contains entry.meeting %}
-<li><a href="{{ presentation.path }}">{{ presentation.basename | replace: "_", " " }}</a></li>
-    			{% endif %}
-		{% endfor %}
-</ul>
-</details> -->
            {% endif %}
         {% endif %}
     {% endif %}

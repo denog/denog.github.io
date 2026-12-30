@@ -1,15 +1,11 @@
 # DENOG Website
 
-## Update in https://github.com/denog/media/
+## Slides
 
-Das Verzeichnis media/ ist ein git submodule, das sich den Inhalt von
-https://github.com/denog/media/ holt. Wenn dort ein Update gemacht wurde, muss
-das submodule hier aktualisiert werden, bspw. mit 
-```
-git submodule update --init --force --remote
-```
-Danach muss auch die Webseite neu gebaut werden, damit die Media-Dateien wieder
-eingelesen und in den html-Seiten gespeichert werden. 
+Die Slides vergangener Veranstaltungen liegen in
+https://github.com/denog/media/ und werden von den Seiten der Konferenzen
+direkt dort verlinkt, bspw.
+`https://github.com/denog/media/blob/main/DENOG15/D2_1030_DENOG15%20-%20TimeSync.pdf`.
 
 
 ## Neue Konferenz anlegen

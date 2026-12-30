@@ -104,7 +104,7 @@ The Livestream will be in Venueless this year. Please register for the free conf
 <br />
 <br />
 
-Presentations and recordings will be available on our website as soon as possible. 
+Presentations and recordings are available here: <a href="recordings.html">Recordings & Slides</a>
 <br />
 Workshop Sunday will not be recorded.
 <br />

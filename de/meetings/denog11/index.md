@@ -24,6 +24,7 @@ meeting_type: conference
  
  <h2> News </h2>
  <br>
+ <h3><a href="recordings.html">Recordings & Slides</a></h3>
  <h3>Please give us your feedback for the conference _<a href="https://forms.gle/yMk5A3R8BsZa2wBt6">here</a>_</h3>
  <br>
  <hr>
