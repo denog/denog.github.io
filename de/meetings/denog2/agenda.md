@@ -20,20 +20,20 @@ The slides for all presentations will be produced in English. The spoken languag
   <td><a href="#agenda8" name="showtip" id="showtip">Native IPv6 via xDSL - How to tweak
   your LNS</a></td>
   <td>Fredy Künzler</td>
-  <td><a href="http://media.denog.de/meetings/denog2/002-Kuenzler-Native_IPv6_via_xdsl.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/002-Kuenzler-Native_IPv6_via_xdsl.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>10:50</td><td>11:10</td>
   <td><a href="#agenda2" name="showtip" id="showtip">RIPE Labs - Operators Tools, Ideas
   and Analysis</a></td>
   <td>Mirjam Kuehne</td>
-  <td><a href="http://media.denog.de/meetings/denog2/003-Kuehne-RIPE_Labs.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/003-Kuehne-RIPE_Labs.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>11:10</td><td>11:10</td>
   <td>DE-CIX Non-Technical Update</td>
   <td>Frank Orlowski</td>
-  <td><a href="http://media.denog.de/meetings/denog2/004a-Orlowski-DE-CIX_Non_Technical_Update.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/004a-Orlowski-DE-CIX_Non_Technical_Update.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>11:10</td><td>12:20</td>
@@ -43,39 +43,39 @@ The slides for all presentations will be produced in English. The spoken languag
 <tr><td></td><td></td>
   <td>Introduction into Network Neutrality</td>
   <td>Dean Ceulic</td>
-  <td><a href="http://media.denog.de/meetings/denog2/004-Ceulic-Netzneutralitaet_eco.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/004-Ceulic-Netzneutralitaet_eco.pdf">PDF</a>
   </td>
 </tr>
 <tr><td></td><td></td>
   <td><a href="#agenda31" name="showtip" id="showtip">Panel Discussion Network Neutrality</a></td>
   <td>Frank Orlowski</td>
-  <td><a href="http://media.denog.de/meetings/denog2/005-Orlowski-Panel_Discussion_Network_Neutrality.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/005-Orlowski-Panel_Discussion_Network_Neutrality.pdf">PDF</a>
   </td>
 </tr>
 <tr bgcolor="#1fb714"><td>12:20</td><td>13:20</td><td colspan="3">Lunch</td></tr>
 <tr><td>13:20</td><td>13:50</td>
   <td><a href="#agenda4" name="showtip" id="showtip">Worst Practices in Networking</a></td>
   <td>Lutz Donnerhacke</td>
-  <td><a href="http://media.denog.de/meetings/denog2/006-Donnerhacke-Worst_current_practice.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/006-Donnerhacke-Worst_current_practice.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>13:50</td><td>14:20</td>
   <td><a href="#agenda5" name="showtip" id="showtip">DE-CIX Technical Update</a></td>
   <td>Arnold Nipper</td>
-  <td><a href="http://media.denog.de/meetings/denog2/007-Nipper-DE-CIX_technical_update.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/007-Nipper-DE-CIX_technical_update.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>14:20</td><td>14:55</td>
   <td><a href="#agenda6" name="showtip" id="showtip">Google Network Filtering Management</a></td>
   <td>Thorsten Dahm</td>
-  <td><a href="http://media.denog.de/meetings/denog2/008-Dahm-ACL_Management_Google.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/008-Dahm-ACL_Management_Google.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>14:55</td><td>15:30</td>
   <td><a href="#agenda7" name="showtip" id="showtip">Essential IPv6 for Linux
   Administrators</a></td>
   <td>Owen DeLong</td>
-  <td><a href="http://media.denog.de/meetings/denog2/009-DeLong-Essential_v6_for_linux_admin.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/009-DeLong-Essential_v6_for_linux_admin.pdf">PDF</a>
   </td>
 </tr>
 <tr bgcolor="#1fb714"><td>15:30</td><td>16:00</td><td colspan="3">Coffee Break</td></tr>
@@ -83,27 +83,27 @@ The slides for all presentations will be produced in English. The spoken languag
   <td><a href="#agenda9" name="showtip" id="showtip">RANCID on speed - Salvation for
   Network Operators</a></td>
   <td>Marcus Stögbauer</td>
-  <td><a href="http://media.denog.de/meetings/denog2/010-Stoegbauer-RANCID_on_Speed.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/010-Stoegbauer-RANCID_on_Speed.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>16:25</td><td>16:45</td>
   <td><a href="#agenda10" name="showtip" id="showtip">An optics life - predict the D-day
   with the help of RANCID</a></td>
   <td>Thomas Weible</td>
-  <td><a href="http://media.denog.de/meetings/denog2/011-Weible-An_Optics_Life.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/011-Weible-An_Optics_Life.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>16:45</td><td>17:15</td>
   <td><a href="#agenda11" name="showtip" id="showtip">The German Internet
   Infrastructure: Exposure and Monitoring</a></td>
   <td>Thomas C. Schmidt</td>
-  <td><a href="http://media.denog.de/meetings/denog2/012-Schmidt-German_Internet_Infrastructure.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/012-Schmidt-German_Internet_Infrastructure.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>17:15</td><td>17:45</td>
   <td>Closing</td>
   <td>Marcus Stögbauer for DENOG Orga</td>
-  <td><a href="http://media.denog.de/meetings/denog2/013-Stoegbauer-Closing_Notes_and_Orga.pdf">PDF</a>
+  <td><a href="https://github.com/denog/media/blob/main/DENOG2/013-Stoegbauer-Closing_Notes_and_Orga.pdf">PDF</a>
   </td>
 </tr>
 <tr bgcolor="#1fb714"><td>17:45</td><td>20:00</td><td colspan="3">Social Event in the foyer

@@ -14,42 +14,42 @@ The slides for all presentations will be produced in English. The spoken languag
 <table class="table">
 <tbody><tr><th>Start</th><th>End</th><th>Title</th><th>Presenter</th><th>Slides</th></tr>
 <tr bgcolor="#1fb714"><td>9:00</td><td>10:00</td><td>Registration &amp; Coffee</td><td></td><td>
-</td></tr><tr><td>10:00</td><td>10:15</td><td>Welcome Notes</td><td>DENOG Orga</td><td> <a href="http://media.denog.de/meetings/denog5/01_Welcome_Notes.pdf">PDF</a>
+</td></tr><tr><td>10:00</td><td>10:15</td><td>Welcome Notes</td><td>DENOG Orga</td><td> <a href="https://github.com/denog/media/blob/main/DENOG5/01_Welcome_Notes.pdf">PDF</a>
 </td></tr>
 <tr><td>10:15</td><td>10:45</td>
   <td><a href="#agenda2" name="showtip" id="showtip">SDN Reality Check</a></td>
   <td>Carsten Michel</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/02_Michel_SDN_Reality_Check.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/02_Michel_SDN_Reality_Check.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>10:45</td><td>11:00</td>
   <td><a href="#agenda3" name="showtip">An analysis of the Internet interconnection density in IPv6 compared to IPv4</a></td>
   <td>Christian Kaufmann</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/03_Kaufmann_Interconnection_density.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/03_Kaufmann_Interconnection_density.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>11:00</td><td>11:15</td>
   <td><a href="#agenda4" name="showtip">Debugging IXPs</a></td>
   <td>Edwin Punt</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/04_Punt_Debugging_IXP.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/04_Punt_Debugging_IXP.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>11:15</td><td>11:45</td>
   <td><a href="#agenda5" name="showtip">Apollon</a></td>
   <td>Daniel Melzer, Oliver Knapp</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/05_01_Melzer_Apollon.pdf">PDF 1</a>
-  <a href="http://media.denog.de/meetings/denog5/05_02_Knapp_Apollon.pdf">PDF 2</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/05_01_Melzer_Apollon.pdf">PDF 1</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/05_02_Knapp_Apollon.pdf">PDF 2</a>
   </td>
 </tr>
 <tr><td>11:45</td><td>12:15</td>
   <td><a href="#agenda12" name="showtip">Internet Governance and interactions with the technical space</a></td>
   <td>Marco Hogewoning</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/12_Hogewoning_Internet_Governance.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/12_Hogewoning_Internet_Governance.pdf">PDF</a>
   </td>
 </tr>
 <tr bgcolor="#1fb714"><td>12:45</td><td>14:15</td><td colspan="3">Lunch Break</td></tr>
@@ -57,7 +57,7 @@ The slides for all presentations will be produced in English. The spoken languag
   <td><a href="#agenda8" name="showtip">How to explore EDNS-Client-Subnet Supporters in your Free Time</a></td>
   <td>Florian Streibelt</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/08_Streibelt_DNS_clientip.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/08_Streibelt_DNS_clientip.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>14:45</td><td>15:15</td>
@@ -65,14 +65,14 @@ The slides for all presentations will be produced in English. The spoken languag
   help</a></td>
   <td>Peter Koch</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/09_Koch_Internet_Societys_Role.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/09_Koch_Internet_Societys_Role.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>15:15</td><td>15:45</td>
   <td><a href="#agenda13" name="showtip">100Gbps in Metro Networks</a></td>
   <td>Sven Krüger</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/13_Krueger_100Gbps_Metro.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/13_Krueger_100Gbps_Metro.pdf">PDF</a>
   </td>
 </tr>
 <tr bgcolor="#1fb714"><td>15:45</td><td>16:30</td><td colspan="3">Coffee Break</td></tr>
@@ -80,28 +80,28 @@ The slides for all presentations will be produced in English. The spoken languag
   <td><a href="#agenda10" name="showtip">Akamai CDN, IPv6 and DNS security</a></td>
   <td>Christian Kaufmann</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/10_Kaufmann_Akamai.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/10_Kaufmann_Akamai.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>17:00</td><td>17:45</td>
   <td><a href="#agenda11" name="showtip">Network Functions Virtualization on top of Xen</a></td>
   <td>Simon Kuenzer</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/11_Kuenzer_Network_Functions_Virtualization_Xen.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/11_Kuenzer_Network_Functions_Virtualization_Xen.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>17:45</td><td>18:15</td>
   <td><a href="#agenda6" name="showtip">Internet Localisation</a></td>
   <td>Ian Cleary</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/06_Cleary_Internet_Localisation.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/06_Cleary_Internet_Localisation.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>18:15</td><td>18:30</td>
   <td>Closing</td>
   <td>DENOG Orga</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog5/14_Closing_Notes.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG5/14_Closing_Notes.pdf">PDF</a>
   </td>
 </tr>
 <tr bgcolor="#1fb714"><td>18:30</td><td></td><td colspan="3">GetTogether in the Lobby</td></tr>

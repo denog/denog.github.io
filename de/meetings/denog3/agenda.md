@@ -20,28 +20,28 @@ The slides for all presentations will be produced in English. The spoken languag
   <td><a href="#agenda2" name="showtip" id="showtip">Building MPLS-based multicast VPN solutions</a></td>
   <td>Carsten Michel</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/02-Michel-mVPN.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/02-Michel-mVPN.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>10:50</td><td>11:30</td>
   <td><a href="#agenda3" name="showtip" id="showtip">How to maximize the available capacity</a></td>
   <td>Emanuel Kleindienst</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/03-Kleindienst-BGP_TE_considerations.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/03-Kleindienst-BGP_TE_considerations.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>11:30</td><td>12:00</td>
   <td><a href="#agenda4" name="showtip" id="showtip">ISC BIND Update</a></td>
   <td>Shane Kerr</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/04-Kerr-BIND.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/04-Kerr-BIND.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>12:00</td><td>12:30</td>
   <td><a href="#agenda5" name="showtip" id="showtip">OpenFlow: From the Future Internet Research into your Network</a></td>
   <td>Hans-Jörg Kolbe</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/05-Kolbe-OpenFlow.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/05-Kolbe-OpenFlow.pdf">PDF</a>
   </td>
 </tr>
 <tr bgcolor="#1fb714"><td>12:30</td><td>13:30</td><td colspan="3">Mittagessen</td></tr>
@@ -49,14 +49,14 @@ The slides for all presentations will be produced in English. The spoken languag
   <td><a href="#agenda6" name="showtip" id="showtip">DE-CIX Technical Update</a></td>
   <td>Arnold Nipper</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/06-Nipper-De-CIX_Technical_Update.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/06-Nipper-De-CIX_Technical_Update.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>14:00</td><td>14:30</td>
   <td><a href="#agenda7" name="showtip" id="showtip">Transmission 3 - five thesis for a longer, faster, easier, more reliable &amp; scalable Network</a></td>
   <td>Thomas Weible</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/07-Weible-Transmission3.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/07-Weible-Transmission3.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>14:30</td><td>14:45</td>
@@ -66,49 +66,49 @@ The slides for all presentations will be produced in English. The spoken languag
   <td>How you can support internet security research</td>
   <td>Sebastian Abt</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/08-1-Abt-Security_Research.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/08-1-Abt-Security_Research.pdf">PDF</a>
   </td>
 </tr>
 <tr><td></td><td></td>
   <td>RIPE Labs - Operators Tools and Data</td>
   <td>Mirjam Kühne</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/08-4-Kuehne-RIPE_Labs.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/08-4-Kuehne-RIPE_Labs.pdf">PDF</a>
   </td>
 </tr>
 <tr><td></td><td></td>
   <td>BGP-Peer Analysis based on Netflow</td>
   <td>Andre Kosak</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/08-2-Kosak-Netflow_BGP_Peer_Analysis.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/08-2-Kosak-Netflow_BGP_Peer_Analysis.pdf">PDF</a>
   </td>
 </tr>
 <tr><td></td><td></td>
   <td>DNSSEC</td>
   <td>Stefan Neufeind</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/08-3-Neufeind-DNSSEC.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/08-3-Neufeind-DNSSEC.pdf">PDF</a>
   </td>
 </tr>
 <tr><td></td><td></td>
   <td>Content-aware Traffic Engineering (CaTE)</td>
   <td>Benjamin Frank</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/08-5-Frank-Content_aware_TE.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/08-5-Frank-Content_aware_TE.pdf">PDF</a>
   </td>
 </tr>
 <tr><td></td><td></td>
   <td>Cold Boot Attacks on Dynamic RAM</td>
   <td>Adnan Vatandas</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/08-6-Vatandas-Cold_Boot_Attacks.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/08-6-Vatandas-Cold_Boot_Attacks.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>14:45</td><td>15:15</td>
   <td><a href="#agenda9" name="showtip" id="showtip">Introduction to Torrus and Gerty</a></td>
   <td>Stanislav Sinyagin</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/09-Sinyagin-Torrus_Gerty_Mooxu.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/09-Sinyagin-Torrus_Gerty_Mooxu.pdf">PDF</a>
   </td>
 </tr>
 <tr bgcolor="#1fb714"><td>15:45</td><td>16:15</td><td colspan="3">Pause</td></tr>
@@ -116,28 +116,28 @@ The slides for all presentations will be produced in English. The spoken languag
   <td><a href="#agenda10" name="showtip" id="showtip">The State of the internet</a></td>
   <td>Christian Kaufmann</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/10-Kaufmann-State_of_The_Internet.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/10-Kaufmann-State_of_The_Internet.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>16:15</td><td>17:00</td>
   <td><a href="#agenda11" name="showtip" id="showtip">RPKI - Authentication for the Border Gateway Protocol</a></td>
   <td>Sebastian Spies</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/11-Spies-RPKI.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/11-Spies-RPKI.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>17:00</td><td>17:30</td>
   <td><a href="#agenda12" name="showtip" id="showtip">Ethernet Fabric enabling the Cloud optimized Data Center</a></td>
   <td>Jörg Ammon</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/12-Ammon-Ethernet_Fabrics.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/12-Ammon-Ethernet_Fabrics.pdf">PDF</a>
   </td>
 </tr>
 <tr><td>17:30</td><td>17:45</td>
   <td>Closing</td>
   <td>DENOG Orga</td>
   <td>
-  <a href="http://media.denog.de/meetings/denog3/13-DENOG-Closing.pdf">PDF</a>
+  <a href="https://github.com/denog/media/blob/main/DENOG3/13-DENOG-Closing.pdf">PDF</a>
   </td>
 </tr>
 <tr bgcolor="#1fb714"><td>17:45</td><td>20:00</td><td colspan="3">Social Event</td></tr>
