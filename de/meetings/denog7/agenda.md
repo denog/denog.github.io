@@ -21,21 +21,21 @@ The slides for all presentations will be produced in English. The spoken languag
     <td>13:45</td>
     <td>Opening/Welcome Words</td>
     <td>DENOG Orga</td>
-    <td><a href="http://media.denog.de/meetings/denog7/11-Opening.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-2-Begrüßung">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/10-Opening.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-2-Begrüßung">Video</a></td>
   </tr>
   <tr>
     <td>13:45</td>
     <td>14:15</td>
     <td><a href="#agenda9" name="showtip" id="showtip">Network Automation and Programmability</a></td>
     <td>Peter Sievers</td>
-    <td><a href="http://media.denog.de/meetings/denog7/11-Sievers-Network_Automation_and_Programmability.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-3-Network_Automation_and_Programmability">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/11-Sievers-Network_Automation_and_Programmability.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-3-Network_Automation_and_Programmability">Video</a></td>
   </tr>
   <tr>
     <td>14:15</td>
     <td>14:45</td>
     <td><a href="#agenda2" name="showtip" id="showtip">Buffering Sucks</a></td>
     <td>Fredy Künzler</td>
-    <td><a href="http://media.denog.de/meetings/denog7/12-Kuenzler-Buffering_Sucks.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-4-Buffering_Sucks">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/12-Kuenzler-Buffering_Sucks.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-4-Buffering_Sucks">Video</a></td>
   </tr>
   <tr>
     <td>14:45</td>
@@ -43,8 +43,8 @@ The slides for all presentations will be produced in English. The spoken languag
     <td>Lightning Talks</td>
     <td></td>
     <td>
-      <a href="http://media.denog.de/meetings/denog7/13.1-A10_DDoS_Thunder_TPS_MVA_DENOG.pdf">PDF - A10</a><br>
-      <a href="http://media.denog.de/meetings/denog7/13.2-Axians Corporate_Okt- 2015_ENG.pdf">PDF - Axians</a><br>
+      <a href="https://github.com/denog/media/blob/main/DENOG7/13.1-A10_DDoS_Thunder_TPS_MVA_DENOG.pdf">PDF - A10</a><br>
+      <a href="https://github.com/denog/media/blob/main/DENOG7/13.2-Axians%20Corporate_Okt-%202015_ENG.pdf">PDF - Axians</a><br>
       <a href="https://media.ccc.de/v/denog7-2015-5-Lightning_Talks">Video</a>
     </td>
   </tr>
@@ -61,27 +61,27 @@ The slides for all presentations will be produced in English. The spoken languag
     <td>16:30</td>
     <td><a href="#agenda1" name="showtip" id="showtip">Evolution of Ethernet Speeds</a></td>
     <td>Greg Hankins</td>
-    <td><a href="http://media.denog.de/meetings/denog7/14-Hankins-Evolution_of_Ethernet_Speeds.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-7-Evolution_of_Ethernet_Speeds">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/14-Hankins-Evolution_of_Ethernet_Speeds.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-7-Evolution_of_Ethernet_Speeds">Video</a></td>
   </tr>
   <tr>
     <td>16:30</td>
     <td>17:00</td>
     <td><a href="#agenda12" name="showtip" id="showtip">Peering DB 2.0</a></td>
     <td>Arnold Nipper</td>
-    <td><a href="http://media.denog.de/meetings/denog7/15-Nipper-Peering_DB_2.0.pdf">PDF</a> | <a href="https://media.ccc.de/v/debog7-2015-8-Peering_DB_2.0">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/15-Nipper-Peering_DB_2.0.pdf">PDF</a> | <a href="https://media.ccc.de/v/debog7-2015-8-Peering_DB_2.0">Video</a></td>
   </tr>
   <tr>
     <td>17:00</td>
     <td>17:30</td>
     <td><a href="#agenda3" name="showtip" id="showtip">IP-Fabrics - Datacenter Networks</a></td>
     <td>Tom Eichhorn</td>
-    <td><a href="http://media.denog.de/meetings/denog7/16-Eichhorn-IP-Fabrics_-_Datacenter_Networks.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-9-IP-Fabrics_-_Datacenter_Networks">Video</a></td></tr>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/16-Eichhorn-IP-Fabrics_-_Datacenter_Networks.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-9-IP-Fabrics_-_Datacenter_Networks">Video</a></td></tr>
   <tr>
     <td>17:30</td>
     <td>18:00</td>
     <td><a href="#agenda10" name="showtip" id="showtip">Free Choice Of CPEs</a></td>
     <td>Simon Kissel</td>
-    <td><a href="http://media.denog.de/meetings/denog7/17-Kissel-Free_Choice_Of_CPEs.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-10-Freie_Endgerätewahl">Video</a></td>
+    <td><a href="https://media.ccc.de/v/denog7-2015-10-Freie_Endgeraetewahl">Video</a></td>
   </tr>
   <tr bgcolor="#1fb714"><td>19:00</td><td></td><td colspan="3"><a href="/meetings/denog7/venue.php?lang=en">Evening Social at Weststadt Bar</a></td></tr>
 </tbody></table>
@@ -96,10 +96,10 @@ The slides for all presentations will be produced in English. The spoken languag
     <td>Lightning Talks</td>
     <td></td>
     <td>
-      <a href="http://media.denog.de/meetings/denog7/21.1-2015-10-30-DENOG-ALU-LightningTalk.pdf">PDF - Alcatel Lucent</a><br>
-      <a href="http://media.denog.de/meetings/denog7/21.2-DENOG7_Welcome_Message_from_the_Hosts_v2_16to9.pdf">PDF - ecix</a><br>
-      <a href="http://media.denog.de/meetings/denog7/21.3-DNS_Trials_and_Tribulations_DENOG_2015_RW01.pdf">PDF - nominum</a><br>
-      <a href="http://media.denog.de/meetings/denog7/21.4-e-wt-20151028-denog-esp8266.pdf">PDF - Tremmel</a><br>
+      <a href="https://github.com/denog/media/blob/main/DENOG7/21.1-2015-10-30-DENOG-ALU-LightningTalk.pdf">PDF - Alcatel Lucent</a><br>
+      <a href="https://github.com/denog/media/blob/main/DENOG7/21.2-DENOG7_Welcome_Message_from_the_Hosts_v2_16to9.pdf">PDF - ecix</a><br>
+      <a href="https://github.com/denog/media/blob/main/DENOG7/21.3-DNS_Trials_and_Tribulations_DENOG_2015_RW01.pdf">PDF - nominum</a><br>
+      <a href="https://github.com/denog/media/blob/main/DENOG7/21.4-e-wt-20151028-denog-esp8266.pdf">PDF - Tremmel</a><br>
       <a href="https://media.ccc.de/v/denog7-2015-11-Lightning_Talks">Video</a>
     </td>
   </tr>
@@ -108,14 +108,14 @@ The slides for all presentations will be produced in English. The spoken languag
     <td>10:00</td>
     <td><a href="#agenda8" name="showtip" id="showtip">DE-CIX Update</a></td>
     <td>Wolfgang Tremmel</td>
-    <td><a href="http://media.denog.de/meetings/denog7/22-Tremmel-DE-CIX_Update.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-12-DE-CIX-Update">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/22-Tremmel-DE-CIX_Update.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-12-DE-CIX-Update">Video</a></td>
   </tr>
   <tr>
     <td>10:00</td>
     <td>10:30</td>
     <td><a href="#agenda4" name="showtip" id="showtip">FFO - Fracking Fiber Optics</a></td>
     <td>Thomas Weible</td>
-    <td><a href="http://media.denog.de/meetings/denog7/23-Weible-FFO_-_Fracking_Fiber_Optics.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-13-FFO_-_Fracking_Fiber_Optics">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/23-Weible-FFO_-_Fracking_Fiber_Optics.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-13-FFO_-_Fracking_Fiber_Optics">Video</a></td>
   </tr>
   <tr bgcolor="#1fb714"><td>10:30</td><td>11:00</td><td colspan="3">Coffee Break</td></tr>
   <tr>
@@ -123,42 +123,42 @@ The slides for all presentations will be produced in English. The spoken languag
     <td>11:30</td>
     <td><a href="#agenda6" name="showtip" id="showtip">Multi-Domain VPN</a></td>
     <td>Thomas Schmid</td>
-    <td><a href="http://media.denog.de/meetings/denog7/24-Schmid-Multi-Domain_VPN.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-14-Multi-Domain_VPN">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/24-Schmid-Multi-Domain_VPN.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-14-Multi-Domain_VPN">Video</a></td>
   </tr>
   <tr>
     <td>11:30</td>
     <td>12:00</td>
     <td><a href="#agenda5" name="showtip" id="showtip">Your Cache/Recursive DNS server also requires your attention</a></td>
     <td>Nicolas Cartron</td>
-    <td><a href="http://media.denog.de/meetings/denog7/25-Cartron-EfficientIP_DNS_Recursive_needs_attention_too.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-15-Your_Cache_Recursive_DNS_server_also_requires_your_attention">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/25-Cartron-EfficientIP_DNS_Recursive_needs_attention_too.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-15-Your_Cache_Recursive_DNS_server_also_requires_your_attention">Video</a></td>
   </tr>
   <tr>
     <td>12:00</td>
     <td>12:30</td>
     <td><a href="#agenda13" name="showtip" id="showtip">Securing Data in Motion</a></td>
     <td>Ulrich Schlegel</td>
-    <td><a href="http://media.denog.de/meetings/denog7/26-Schlegel-Securing_Data_in_Motion.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-16-Securing_Data_in_Motion">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/26-Schlegel-Securing_Data_in_Motion.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-16-Securing_Data_in_Motion">Video</a></td>
   </tr>
   <tr>
     <td>12:30</td>
     <td>13:00</td>
     <td><a href="#agenda11" name="showtip" id="showtip">Aus der sys4 Projektwerkstatt</a></td>
     <td>Patrick Ben Koetter, sys4 AG</td>
-    <td><a href="http://media.denog.de/meetings/denog7/27-Koetter-sys4_Projektküche.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-17-Aus_der_sys4_Projektwerkstatt">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/27-Koetter-sys4_Projektkueche.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-17-Aus_der_sys4_Projektwerkstatt">Video</a></td>
   </tr>
   <tr>
     <td>13:00</td>
     <td>13:30</td>
     <td><a href="#agenda7" name="showtip" id="showtip">Reliable and Secure DHCPv6 Expected</a></td>
     <td>Christopher Werny</td>
-    <td><a href="http://media.denog.de/meetings/denog7/28-Werny-Reliable_and_Secure_DHCPv6_Expected.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-18-Reliable_and_Secure_DHCPv6_Expected">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/28-Werny-Reliable_and_Secure_DHCPv6_Expected.pdf">PDF</a></td>
   </tr>
   <tr>
     <td>13:30</td>
     <td>13:45</td>
     <td>Closing Talk</td>
     <td>DENOG Orga</td>
-    <td><a href="http://media.denog.de/meetings/denog7/29-Closing_Notes.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-19-Closing_Talk">Video</a></td>
+    <td><a href="https://github.com/denog/media/blob/main/DENOG7/29-Closing_Notes.pdf">PDF</a> | <a href="https://media.ccc.de/v/denog7-2015-19-Closing_Talk">Video</a></td>
   </tr>
   <tr bgcolor="#1fb714"><td>13:45</td><td>15:00</td><td colspan="3">Farewell Lunch &amp; Coffee</td></tr>
 </tbody></table>
